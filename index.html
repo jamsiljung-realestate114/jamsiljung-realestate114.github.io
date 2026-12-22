@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>잠실정공인중개사사무소</title>
+  <meta name="description" content="잠실에 21년째 거주 중인 공인중개사가 운영하는 잠실정공인중개사사무소입니다. 잠실래미안아이파크(상가동 1층 114호), 잠실르엘, 잠실파크리오 매매·전세·월세 실매물과 부동산 소식을 전합니다." />
+  <meta name="keywords" content="잠실정공인중개사사무소, 잠실정부동산, 잠실래미안아이파크, 잠실르엘, 잠실파크리오, 송파구 신천동 부동산, 정진선" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="잠실정공인중개사사무소 | 잠실의 가치를 높이다" />
+  <meta property="og:description" content="잠실에 21년째 거주 중인 공인중개사의 노하우로 잠실래미안아이파크, 잠실르엘, 잠실파크리오 매매·전세·월세 실매물을 엄선해 제공합니다." />
+  <link rel="canonical" href="https://jamsiljung-realestate114.github.io/jamsiljung-office/" />
+  <meta property="og:url" content="https://jamsiljung-realestate114.github.io/jamsiljung-office/" />
+  <!-- 네이버 서치어드바이저에 새 주소를 등록하면 발급되는 HTML 태그를 아래 줄과 교체하세요 -->
+  <!-- <meta name="naver-site-verification" content="여기에_새_인증값_입력" /> -->
+  <style>
+    /*
+      Design concept (three alternatives considered):
+      1. Warm architectural stone & brushed bronze monograph (matches the screenshot's serene gray curve + champagne rule).
+      2. Crisp blueprint grid sheet on slate paper (too technical/cold for residential trust).
+      3. Dark obsidian gallery catalog (too heavy on bright mobile screens).
+      Chosen: Architectural stone & charcoal gallery monograph — #F7F5F1 warm limestone ground,
+      #1E2022 deep architectural charcoal hero, #B89B72 muted bronze hairline accents,
+      #222426 ink text (high contrast >= 12:1 on limestone).
+    */
+    :root {
+      --stone: #F7F5F1;
+      --stone-deep: #ECE8E0;
+      --charcoal: #1E2022;
+      --charcoal-soft: #2C2F33;
+      --ink: #222426;
+      --muted: #5C5F63;
+      --bronze: #B89B72;
+      --bronze-dark: #8C704B;
+      --line: #DDD7CC;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--stone);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: calc(32px + env(safe-area-inset-bottom));
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* Top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 245, 241, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+    .brand .accent { color: #1E5AA8; }
+    .nav {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+      color: var(--muted);
+      overflow-x: auto;
+      min-width: 0;
+    }
+    .nav a {
+      padding: 8px 4px;
+      white-space: nowrap;
+      transition: color 0.15s;
+    }
+    .nav a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: var(--charcoal);
+      color: #F4F2EE;
+      overflow: hidden;
+      min-height: 430px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 72px 24px;
+    }
+    .hero-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.28;
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+    }
+    .hero h1 {
+      font-family: "Hahmlet", "Pretendard", serif;
+      font-size: clamp(28px, 6vw, 44px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.25;
+    }
+    .hero-rule {
+      width: 64px;
+      height: 2px;
+      background: var(--bronze);
+      margin: 22px auto;
+    }
+    .hero p {
+      font-size: clamp(15px, 2.6vw, 18px);
+      color: #DCD7CE;
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    .hero-actions {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: transform 0.12s, opacity 0.15s;
+      cursor: pointer;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--bronze);
+      color: #1A1B1D;
+    }
+    .btn-outline {
+      border: 1px solid rgba(244, 242, 238, 0.45);
+      color: #F4F2EE;
+    }
+
+    /* Sections */
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    section:last-of-type { border-bottom: none; }
+    .sec-head {
+      margin-bottom: 32px;
+    }
+    .sec-head h2 {
+      font-family: "Hahmlet", "Pretendard", serif;
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .sec-head p {
+      color: var(--muted);
+      font-size: 15px;
+      word-break: keep-all;
+    }
+
+    /* Promises */
+    .promises {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .promise {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 26px 24px;
+    }
+    .promise-tag {
+      font-family: "Barlow Condensed", "Pretendard", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--bronze-dark);
+      margin-bottom: 10px;
+    }
+    .promise h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .promise p {
+      font-size: 15px;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+
+    /* Complexes */
+    .complex-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .complex {
+      background: var(--charcoal-soft);
+      color: #F4F2EE;
+      border-radius: 16px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .complex h3 {
+      font-family: "Hahmlet", "Pretendard", serif;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .complex p {
+      font-size: 14px;
+      color: #CFCAC1;
+      margin-top: 6px;
+      word-break: keep-all;
+    }
+    .complex-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chip-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 14px;
+      font-weight: 500;
+      color: #F7F5F1;
+      transition: background 0.15s;
+    }
+    .chip-link:hover { background: rgba(184, 155, 114, 0.3); }
+
+    /* Contact & Info */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .info-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 26px 24px;
+    }
+    .info-row {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--stone-deep);
+    }
+    .info-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-row:first-child { padding-top: 0; }
+    .info-label {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .info-val {
+      font-size: 16px;
+      font-weight: 600;
+      word-break: keep-all;
+    }
+    .info-val a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--bronze); text-underline-offset: 4px; }
+
+    .channel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .channel-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 54px;
+      padding: 0 18px;
+      border-radius: 12px;
+      background: var(--stone);
+      border: 1px solid var(--line);
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.15s;
+    }
+    .channel-btn:hover { background: var(--stone-deep); }
+    .channel-btn span:last-child { color: var(--bronze-dark); font-size: 14px; }
+
+    footer {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 12px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M6 27V14a10 10 0 0 1 20 0v13" stroke="#1E2022" stroke-width="2" />
+          <path d="M11 27V14a5 5 0 0 1 10 0v13" stroke="#1E2022" stroke-width="1.5" />
+          <path d="M13 18h6M13 22h6M16 14v13" stroke="#B89B72" stroke-width="1.5" />
+          <path d="M3 27h26" stroke="#1E2022" stroke-width="2" />
+        </svg>
+        <span><span class="accent">잠실정</span>공인중개사사무소</span>
+      </a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#intro">소개</a>
+        <a href="#complexes">매물정보</a>
+        <a href="#contact">오시는 길</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-bottom:none;">
+      <svg class="hero-art" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M-40 520 C 260 440, 320 200, 620 180 C 900 160, 1020 40, 1260 -20" stroke="#F4F2EE" stroke-width="1.5" fill="none" />
+        <path d="M-40 440 C 220 340, 340 120, 660 110 C 940 100, 1080 -10, 1260 -60" stroke="#B89B72" stroke-width="1.2" fill="none" />
+        <path d="M120 620 C 380 510, 480 280, 780 260 C 1020 245, 1140 140, 1260 90" stroke="#F4F2EE" stroke-width="1" fill="none" />
+        <line x1="220" y1="0" x2="220" y2="600" stroke="#F4F2EE" stroke-width="0.6" />
+        <line x1="600" y1="0" x2="600" y2="600" stroke="#F4F2EE" stroke-width="0.6" />
+        <line x1="980" y1="0" x2="980" y2="600" stroke="#F4F2EE" stroke-width="0.6" />
+      </svg>
+      <div class="hero-content">
+        <h1>[잠실] 의 가치를 높이다</h1>
+        <div class="hero-rule"></div>
+        <p>잠실에 21년째 거주 중인 공인중개사의 노하우를 바탕으로 잠실에 최적화된 정보를 제공합니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:02-423-8088">전화 상담 02-423-8088</a>
+          <a class="btn btn-outline" href="#complexes">단지별 매물 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section id="intro">
+        <div class="sec-head">
+          <h2>아름다운 삶, 아름다운 아파트</h2>
+          <p>실시간으로 엄선된 양질의 매물과 정확한 지역 정보로 안정적인 내 집 마련을 돕습니다.</p>
+        </div>
+        <div class="promises">
+          <article class="promise">
+            <div class="promise-tag">WHY</div>
+            <h3>잠실 거주 21년의 눈</h3>
+            <p>잠실에 대한 가장 정확한 정보는 오래 살아본 사람만이 잘 알고 있습니다. 잠실정공인중개사는 잠실 거주 21년의 공인중개사가 운영합니다.</p>
+          </article>
+          <article class="promise">
+            <div class="promise-tag">WHAT</div>
+            <h3>잠실 핵심 단지 전문</h3>
+            <p>잠실래미안아이파크, 잠실르엘, 잠실파크리오를 중심으로 다양한 서울권 아파트 매물을 엄선하여 제공합니다.</p>
+          </article>
+          <article class="promise">
+            <div class="promise-tag">WHO</div>
+            <h3>신뢰를 쌓는 부동산</h3>
+            <p>매물 정보뿐 아니라 부동산 관련 상식과 아파트 소식까지 꾸준히 전하며 만족스러운 주거생활을 돕습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="complexes">
+        <div class="sec-head">
+          <h2>주요 단지 매물정보</h2>
+          <p>네이버 블로그와 부동산뱅크에 올라온 최신 매물 페이지로 바로 이동합니다.</p>
+        </div>
+        <div class="complex-list">
+          <article class="complex">
+            <div>
+              <h3>잠실래미안아이파크</h3>
+              <p>신천동 20-4 · 상가동 1층 114호 단지 내 사무소</p>
+            </div>
+            <div class="complex-links">
+              <a class="chip-link" href="https://m.blog.naver.com/house_is_gold?categoryNo=117&tab=1" target="_blank" rel="noopener">블로그 매물 보기 ↗</a>
+              <a class="chip-link" href="https://4985.neonet.co.kr/" target="_blank" rel="noopener">부동산뱅크 ↗</a>
+            </div>
+          </article>
+
+          <article class="complex">
+            <div>
+              <h3>잠실르엘</h3>
+              <p>잠실 미성·크로바 재건축 신축 단지 매매·전세·월세</p>
+            </div>
+            <div class="complex-links">
+              <a class="chip-link" href="https://m.blog.naver.com/house_is_gold?categoryNo=18&tab=1" target="_blank" rel="noopener">블로그 매물 보기 ↗</a>
+              <a class="chip-link" href="https://4985.neonet.co.kr/" target="_blank" rel="noopener">부동산뱅크 ↗</a>
+            </div>
+          </article>
+
+          <article class="complex">
+            <div>
+              <h3>잠실파크리오</h3>
+              <p>신천동 17 · 대단지 매매·전세·월세 실시간 매물</p>
+            </div>
+            <div class="complex-links">
+              <a class="chip-link" href="https://m.blog.naver.com/house_is_gold?categoryNo=458&tab=1" target="_blank" rel="noopener">블로그 매물 보기 ↗</a>
+              <a class="chip-link" href="https://4985.neonet.co.kr/" target="_blank" rel="noopener">부동산뱅크 ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="sec-head">
+          <h2>오시는 길 · 상담 문의</h2>
+          <p>매물 문의와 상담을 편하게 연락 주세요.</p>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-row">
+              <div class="info-label">주소</div>
+              <div class="info-val">서울시 송파구 올림픽로35길 45<br />잠실래미안아이파크 상가동 1층 114호</div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">대표 전화</div>
+              <div class="info-val"><a href="tel:02-423-8088">02-423-8088</a></div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">휴대폰</div>
+              <div class="info-val"><a href="tel:010-6305-0107">010-6305-0107</a></div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">팩스</div>
+              <div class="info-val">0504-374-9077</div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label" style="margin-bottom:12px;">공식 채널 바로가기</div>
+            <div class="channel-list">
+              <a class="channel-btn" href="https://blog.naver.com/house_is_gold" target="_blank" rel="noopener">
+                <span>네이버 블로그 (최신 소식·매물)</span>
+                <span>열기 ↗</span>
+              </a>
+              <a class="channel-btn" href="https://4985.neonet.co.kr/" target="_blank" rel="noopener">
+                <span>부동산뱅크 전용 매물 페이지</span>
+                <span>열기 ↗</span>
+              </a>
+              <a class="channel-btn" href="https://place.map.kakao.com/1427319051" target="_blank" rel="noopener">
+                <span>카카오맵 위치 보기</span>
+                <span>지도 ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <strong>잠실정공인중개사사무소</strong> · 대표 정진선<br />
+    중개사무소 등록번호 11710-2024-00173 · 사업자등록번호 547-05-03438<br />
+    서울특별시 송파구 올림픽로35길 45, 잠실래미안아이파크 상가동 1층 114호 (신천동 20-4)
+  </footer>
+</body>
+</html>
